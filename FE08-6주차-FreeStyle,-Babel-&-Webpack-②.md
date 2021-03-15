@@ -250,3 +250,7 @@ export default config;
 
 ### 테스트 프로젝트 (.zip)
 - [test_webpack_project.zip](https://github.com/17-sss/fe-w6-free-style/files/6140402/test_webpack_project.zip)
+
+<hr/>
+
+시간나면 웹팩 조금 더 공부하기. express (서버) 부분은 웹팩 적용 안 된 상태
