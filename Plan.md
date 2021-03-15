@@ -12,7 +12,8 @@
     - 어느 날짜에 TODO가 있다면 달력에 표시
 - [Todo Download] 버튼을 누르면 자동으로 md문서로 변환되어 다운로드
     - 직접 Markdown Parser를 만들까? (정규표현식 활용해야할까?)
-    - 아니면 Markdown Editor API 찾아보기
+    - 아니면 API 찾아보기
+        - [TOAST UI : Markdown](https://github.com/nhn/tui.editor)
 
 ### **2**. 한번 해볼것 (옵션)
 - webpack. 한번도 안해봤으니까.
